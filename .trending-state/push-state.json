@@ -1,10 +1,4 @@
 {
-  "2026-11-22": {
-    "pushed": true,
-    "at": "2026-11-21T18:46:17.093Z",
-    "count": 15,
-    "trigger": "schedule"
-  },
   "2026-11-23": {
     "pushed": true,
     "at": "2026-11-22T19:07:02.683Z",
@@ -177,6 +171,12 @@
     "pushed": true,
     "at": "2026-12-20T16:55:00.637Z",
     "count": 14,
+    "trigger": "schedule"
+  },
+  "2026-12-22": {
+    "pushed": true,
+    "at": "2026-12-21T20:51:12.727Z",
+    "count": 15,
     "trigger": "schedule"
   }
 }
